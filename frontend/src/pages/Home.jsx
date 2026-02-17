@@ -117,7 +117,7 @@ const Home = () => {
                 <p className=' flex items-center justify-center md:text-2xl lg:text-3xl sm:text-xl text-xl font-extralight tracking-wider m-3 mt-5 sm:mt-4 md:mt-5'>Experince Authentic Farm Life With Modern Comforts</p>
             </div>
 
-            <div className='flex-col grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mt-3'>
+            <div className='flex-col grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mt-9'>
             {
                 hospitals.map((item) => (
 
@@ -139,4 +139,4 @@ const Home = () => {
     )
 }
 
-export default Home
+export default Home;
